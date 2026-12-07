@@ -3,7 +3,7 @@
 Ask your agent for three Amazon listings and it opens the product pages, checks what buyers liked and disliked, and compares the actual offers and delivery options. It uses your regular browser without an Amazon API, shopping MCP, or checkout service. It leaves your cart alone.
 
 ```
-openclaw skills install @hannesrudolph/amazon-shopping-shortlist --version 0.1.0-beta.1
+openclaw skills install @hannesrudolph/amazon-shopping-shortlist --version 0.1.0-beta.2
 ```
 
 Try “Which electric coffee grinder under €50 on Amazon Germany would you pick for a small kitchen?” or “Compare these two listings for delivery to Canada, including shipping and any import fees you can see.”
